@@ -1,0 +1,16 @@
+# Rahasia dan file lokal (JANGAN diunggah)
+backend/.env
+android/local.properties
+
+# Berkas hasil/sementara
+backend/writable/logs/*
+backend/writable/cache/*
+backend/writable/session/*
+backend/writable/debugbar/*
+!backend/writable/**/index.html
+!backend/writable/**/.htaccess
+android/.gradle/
+android/.idea/
+android/**/build/
+*.apk
+*.iml
