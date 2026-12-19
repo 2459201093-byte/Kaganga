@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <ImageView android:layout_width="match_parent" android:layout_height="200dp" android:scaleType="centerCrop" android:src="@drawable/foto_siger" android:contentDescription="Menara Siger Lampung"/>
+        <ImageView android:layout_width="match_parent" android:layout_height="22dp" android:scaleType="fitXY" android:src="@drawable/tapis" android:importantForAccessibility="no"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="16dp" android:paddingStart="20dp" android:text="Tabik pun!" android:textColor="@color/coklat" android:textSize="32sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/tvSapa" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="20dp" android:paddingBottom="8dp" android:textSize="16sp"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <LinearLayout android:id="@+id/cardKenali" android:layout_width="0dp" android:layout_height="170dp" android:layout_weight="1" android:layout_margin="6dp" android:background="@drawable/kartu_emas" android:clickable="true" android:focusable="true" android:orientation="vertical" android:padding="12dp">
+                <ImageView android:id="@+id/ico_cardKenali" android:layout_width="100dp" android:layout_height="58dp" android:src="@drawable/ic_aksara" android:importantForAccessibility="no"/>
+                <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Kenali aksara" android:textColor="@color/teks" android:textSize="17sp" android:textStyle="bold"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20 huruf induk" android:textColor="@color/teks" android:textSize="13sp"/>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/cardMembaca" android:layout_width="0dp" android:layout_height="170dp" android:layout_weight="1" android:layout_margin="6dp" android:background="@drawable/kartu_muda" android:clickable="true" android:focusable="true" android:orientation="vertical" android:padding="12dp">
+                <ImageView android:id="@+id/ico_cardMembaca" android:layout_width="100dp" android:layout_height="58dp" android:src="@drawable/ic_buku" android:importantForAccessibility="no"/>
+                <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Membaca" android:textColor="@color/teks" android:textSize="17sp" android:textStyle="bold"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Kata dan kalimat" android:textColor="@color/teks" android:textSize="13sp"/>
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <LinearLayout android:id="@+id/cardMenulis" android:layout_width="0dp" android:layout_height="170dp" android:layout_weight="1" android:layout_margin="6dp" android:background="@drawable/kartu_muda" android:clickable="true" android:focusable="true" android:orientation="vertical" android:padding="12dp">
+                <ImageView android:id="@+id/ico_cardMenulis" android:layout_width="100dp" android:layout_height="58dp" android:src="@drawable/ic_menulis" android:importantForAccessibility="no"/>
+                <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Menulis" android:textColor="@color/teks" android:textSize="17sp" android:textStyle="bold"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tebalkan aksara" android:textColor="@color/teks" android:textSize="13sp"/>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/cardUjian" android:layout_width="0dp" android:layout_height="170dp" android:layout_weight="1" android:layout_margin="6dp" android:background="@drawable/kartu_emas" android:clickable="true" android:focusable="true" android:orientation="vertical" android:padding="12dp">
+                <ImageView android:id="@+id/ico_cardUjian" android:layout_width="100dp" android:layout_height="58dp" android:src="@drawable/ic_piala" android:importantForAccessibility="no"/>
+                <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Uji kompetensi" android:textColor="@color/teks" android:textSize="17sp" android:textStyle="bold"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Raih nilai terbaik" android:textColor="@color/teks" android:textSize="13sp"/>
+            </LinearLayout>
+        </LinearLayout>
+        <Button android:id="@+id/btnRiwayat" android:layout_width="match_parent" android:layout_height="56dp" android:layout_margin="18dp" android:text="Riwayat nilai"/>
+        <Button android:id="@+id/btnKeluar" style="@style/Widget.MaterialComponents.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginStart="18dp" android:layout_marginEnd="18dp" android:layout_marginBottom="18dp" android:text="Keluar"/>
+    </LinearLayout>
+</ScrollView>

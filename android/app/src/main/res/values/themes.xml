@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Kaganga" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/emas</item>
+        <item name="colorPrimaryDark">@color/coklat_tua</item>
+        <item name="colorOnPrimary">@color/teks</item>
+        <item name="colorSecondary">@color/coklat</item>
+        <item name="android:windowBackground">@color/krem</item>
+        <item name="android:textColor">@color/teks</item>
+        <item name="android:statusBarColor">@color/coklat_tua</item>
+        <item name="shapeAppearanceSmallComponent">@style/Bulat</item>
+    </style>
+    <style name="Bulat" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">18dp</item>
+    </style>
+</resources>

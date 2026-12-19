@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="coklat">#8A6508</color>
+    <color name="coklat_tua">#A67C0F</color>
+    <color name="krem">#FFFDF6</color>
+    <color name="putih">#FFFFFF</color>
+    <color name="hijau">#2E7D32</color>
+    <color name="merah">#C62828</color>
+    <color name="abu">#6D6D6D</color>
+    <color name="tombol">#D4A017</color>
+    <color name="emas">#D4A017</color>
+    <color name="teks">#3A2A05</color>
+</resources>
