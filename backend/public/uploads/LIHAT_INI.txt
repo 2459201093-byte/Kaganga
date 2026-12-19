@@ -1,0 +1,3 @@
+Folder ini berisi gambar materi. Gambar yang ada sekarang hanya PENGGANTI (tulisan latin).
+Ganti dengan gambar aksara Lampung dan gambar benda asli, dengan NAMA FILE YANG SAMA
+(atau ubah kolom gambar di database). Format disarankan PNG, ukuran sekitar 400x400.
